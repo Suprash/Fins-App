@@ -1,0 +1,16 @@
+{
+  "name": "khata-lite",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently --kill-others --names API,WEB \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build --workspace frontend",
+    "demo": "concurrently --kill-others --names API,WEB \"node backend/src/server.js --demo\" \"npm run demo -w frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  }
+}

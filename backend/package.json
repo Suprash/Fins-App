@@ -1,0 +1,13 @@
+{
+  "name": "khata-lite-backend",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^8.24.11"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  }
+}
